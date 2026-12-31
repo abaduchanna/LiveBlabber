@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LiveBlabber"
+rootProject.name = "LiveSharer"
 include(":app")

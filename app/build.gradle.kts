@@ -17,7 +17,7 @@ android {
         targetSdk = 35
         versionCode = 36
         versionName = "0.11.0"
-        manifestPlaceholders["appName"] = "LiveBlabber"
+        manifestPlaceholders["appName"] = "LiveSharer"
     }
 
     signingConfigs {
@@ -52,5 +52,5 @@ android {
 }
 
 base {
-    archivesName.set("LiveBlabber")
+    archivesName.set("LiveSharer")
 }
